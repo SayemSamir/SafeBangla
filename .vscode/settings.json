@@ -1,0 +1,10 @@
+{
+  "editor.formatOnSave": false,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "terminal.integrated.cwd": "${workspaceFolder}",
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/data/resq_db.json": false
+  }
+}

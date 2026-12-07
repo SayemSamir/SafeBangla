@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.aistudio/
+.gmp_cache/
+data/
+uploads/
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+.DS_Store
+Thumbs.db
