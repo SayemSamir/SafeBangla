@@ -7,9 +7,8 @@ An intelligent, multi-agency disaster coordination MIS uniting citizens, registe
 ## 🏠 Homepage Preview
 
 <p align="center">
-  <img src="screenshots/Home Deshboard.png" alt="SafeBangla Homepage" width="100%">
+  <img src="screenshot/Home Deshboard.png" alt="SafeBangla Homepage" width="100%">
 </p>
-[⬆ Back to Top](#-RESQ BANGLADESH — Smart Disaster & Emergency Response System)
 
 ## Academic Project Information
 
