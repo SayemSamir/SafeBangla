@@ -4,6 +4,12 @@
 An intelligent, multi-agency disaster coordination MIS uniting citizens, registered volunteers, Fire Service & Civil Defence, hospitals, and district administrators across Bangladesh.
 
 ---
+## 🏠 Homepage Preview
+
+<p align="center">
+  <img src="screenshots/Home Deshboard.png" alt="SafeBangla Homepage" width="100%">
+</p>
+
 
 ## Academic Project Information
 
